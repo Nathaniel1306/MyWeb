@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Black+Ops+One&family=Dancing+Script:wght@400..700&family=Hibur+Mono&family=Indie+Flower&family=Press+Start+2P&family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ILOVEEYOUSOOMUCHH</title>
+
+    <style>
+        body{
+            position:relative;
+            display: flex;
+            margin: 0;
+            height: 50vh;
+            overflow: hidden;
+            background: rgb(250, 207, 214);
+            
+            
+        }
+        .courosel {
+            position: absolute;
+            left: 60px;
+            margin: 100px auto;
+            width: 90%;
+            height: 40vh;
+            display: flex;
+            overflow-x: auto ;
+            overflow: hidden;
+            padding-right: 1em;
+            mask-image: linear-gradient(to right,transparent, #000 10% 90%,transparent)
+        }
+        .group{
+            position: relative;
+            display: flex;
+            width: max-content;
+            will-change: transform;
+            align-items: center;
+            justify-content: center;
+            gap: 1em;
+            padding-right: 1em;
+            border: solid 10px pink;
+
+            animation: spin 70s infinite linear;
+        }
+        .card {
+            position: relative;
+            flex: 0 0 5em;
+            height: 235px;
+            width: 0;
+            background: rgb(243, 162, 176);
+            padding: 20px 20px;
+            flex-shrink: 0;
+            font-size: 3rem;
+            border-radius: 15px;
+            text-align: center;
+            align-content: center ;
+            overflow: hidden;
+            
+        }
+        .card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .courosel:hover .card img{
+            filter: grayscale(.8);
+        }
+        .card:hover img{
+            filter: grayscale(0) !important;
+            transform: scale(1.06);
+        }
+        .courosel:hover .group{
+            animation-play-state:paused ;
+        }
+        
+        @keyframes spin{
+            from {translate: 0;}
+            to{translate: -100%;}
+        }
+        .crd {
+            position: absolute;
+            top: 400px;
+            left: 0px;
+            height: 250px;
+            margin: auto;
+            width: 100vh;
+            padding: 20px 20px;
+            position: relative;
+            border: solid 3px #f50762;
+            border-radius: 15px;
+        }
+        .crd h1 {
+            font-size: 30px;
+            font-style: bold;
+                }
+        .crd p {
+            font-size: 15px;
+            font-weight: 700;
+            font-style: normal;
+        }
+        p{
+         font-family: "Dancing Script", cursive;
+         font-size: 15px;
+        }
+
+    </style>
+
+</head>
+<body>
+    <div class="courosel">
+        <div class="group">
+            <div class="card"><img src="bak.png" alt=""></div>
+            <div class="card"><img src="2.png" alt=""></div>
+            <div class="card"><img src="3.png" alt=""></div>
+            <div class="card"><img src="4.png" alt=""></div>
+            <div class="card"><img src="5.png" alt=""></div>
+            <div class="card"><img src="6.png" alt=""></div>
+            <div class="card"><img src="7.png" alt=""></div>
+            <div class="card"><img src="8.png" alt=""></div>
+            <div class="card"><img src="9.png" alt=""></div>
+            <div class="card"><img src="10.png" alt=""></div>
+            <div class="card"><img src="11.png" alt=""></div>
+            <div class="card"><img src="12.png" alt=""></div>
+            <div class="card"><img src="13.png" alt=""></div>
+            <div class="card"><img src="14.png" alt=""></div>
+            <div class="card"><img src="15.png" alt=""></div>
+            <div class="card"><img src="giphy (2).webp" alt=""></div>
+
+        </div>
+               <div aria="hidden" class="group">
+            <div class="card"><img src="bak.png" alt=""></div>
+            <div class="card"><img src="2.png" alt=""></div>
+            <div class="card"><img src="3.png" alt=""></div>
+            <div class="card"><img src="4.png" alt=""></div>
+            <div class="card"><img src="5.png" alt=""></div>
+            <div class="card"><img src="6.png" alt=""></div>
+            <div class="card"><img src="7.png" alt=""></div>
+            <div class="card"><img src="8.png" alt=""></div>
+            <div class="card"><img src="9.png" alt=""></div>
+            <div class="card"><img src="10.png" alt=""></div>
+            <div class="card"><img src="11.png" alt=""></div>
+            <div class="card"><img src="12.png" alt=""></div>
+            <div class="card"><img src="13.png" alt=""></div>
+            <div class="card"><img src="14.png" alt=""></div>
+            <div class="card"><img src="15.png" alt=""></div>
+            <div class="card"><img src="giphy (2).webp" alt=""></div>
+
+        </div>
+    </div>
+
+    <div class="crd">
+    <h1>PHOTOS</h1>
+    <p style="font-size: 30px;">Eto yung mga photo natin na nag papaalala saakin na ikaw ang pinakamamahal ko sa buhay ko. etong mga larawan na to ang nag bibigay sakin nang saya at motivation para mag pa tuloy sa buhay. Baby I love you so much!!🤍🤍</p>
+    </div>
+
+    <button onclick="window.location.href='page2.html'" style="position: absolute; top: 20px; left: 20px; padding: 10px 20px; font-size: 16px; background-color: #f50762; color: white; border: none; border-radius: 5px; cursor: pointer; top: 480px; left: 970px;">Return</button>
+
+    <div>
+        <img src="booth.jpg" style="width: 200px; height: 250px; border: solid 2px #f5079a; position: absolute; top: 465px; left: 89%; transform: translateX(-50%); transition: transform 0.3s ease-in-out;" onmouseover="this.style.transform='scale(1.1) translateX(-50%)'" onmouseout="this.style.transform='scale(1) translateX(-50%)';">
+        <img src="upo.png" style="width: 200px; height: 250px; border: solid 2px #f5079a; position: absolute; top: 465px; left: 11%; transform: translateX(-50%); transition: transform 0.3s ease-in-out;" onmouseover="this.style.transform='scale(1.1) translateX(-50%)'" onmouseout="this.style.transform='scale(1) translateX(-50%)';">
+    </div>
+
+    <music controls autoplay visibility: hidden style="display: none;">
+        <source src="bgm1.mp3">
+     </music>
+
+</body>
+</html>

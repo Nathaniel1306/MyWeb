@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <title>HAPPY BIRTHDAY BABY</title>
+        <link href="https://fonts.googleapis.com/css2?family=Anton&family=Black+Ops+One&display=swap" rel="stylesheet">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Anton&family=Black+Ops+One&family=Indie+Flower&display=swap" rel="stylesheet">
+
+        <style>
+                .anton-regular {
+                font-family: "Anton", sans-serif;
+                font-weight: 400;
+                font-style: normal;
+                }
+
+
+
+                body{
+                        background-image: url("HBG.png");
+                        background-size: contain;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        height: 150vh;
+                        overflow: hidden;
+                        transform: scale(1.5);
+
+                }
+                .btn{
+                        background-color: #e44695;
+                        color: rgb(240, 225, 225);
+                        left: -16vh;     
+                        font-size: medium;                   
+
+                        height: 35px;
+                        border-radius: 12px;
+                        border: none;
+                        cursor: pointer;
+                        position:relative;
+                        padding: 10px 20px;
+                        text-align: center;
+                        z-index: 0;
+                }
+                .btn::after{
+                        content: "";
+                        z-index: -1;
+                        position: absolute;
+                        width: 100%;
+                        height: 100%;
+                        background-color: #f34ad7;
+                        left: 0;
+                        top: 0%;
+                        border-radius: 10px;
+                }                
+                .btn::before{
+                        content: "";
+                        background: linear-gradient(45deg, #f81b8a, #1effd9, #051eff);
+                        position: absolute;
+                        top: -2px;
+                        left: -2px;
+                        background-size: 600%;
+                        z-index: -1;
+                        width: calc(100% + 4px);
+                        height: calc(100% + 4px);
+                        filter: blur(8px);
+                        animation: glowing 20s linear infinite;
+                        
+                        transition: opacity .3s ease-in-out;
+                        border-radius: 10px;
+                        opacity: 1;
+                }
+          
+                
+
+                @keyframes glowing {
+                        0%{background-position: 0 0 ;}
+                        50%{background-position: 400% 0 ;}
+                        100%{background-position: 0 0 ;}
+
+
+                }
+                .cakeN{
+                        position: relative;
+                        height: 35vh;
+                        top: -25vh;
+                        left: 9vh;
+                        padding: 0 0;
+                        animation: shake 1.5s infinite;
+
+                }
+                @keyframes shake {
+                        10%{transform: scale(0.05) rotate(5deg);}
+                        20%{transform: scale(1.05) rotate(-5deg);}
+                        30%{transform: scale(1.05) rotate(5deg);}
+                        10%{transform: none;}
+
+
+                }
+                audio{
+                        visibility: hidden;
+                        display: none;
+                        }
+                
+
+        </style>
+</head>
+
+        <body>
+                <audio controls autoplay style="display:none; visibility:hidden;">
+                        <source src="ian.mp3">
+                </audio>
+                
+                <img class="cakeN" src="cakeN.png">
+
+
+                <a href="page2.html" >
+                <button class="btn";>Click Me</button>
+                </a>
+
+
+
+        </body>
+</head>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!----
+<body style="background-color: #ffbedf;">
+        
+         <audio controls autoplay visibility="hidden" style="display: none;">
+                <source src="music.mp3">
+            </audio>
+
+        <h1 style="color: rgb(248, 248, 248); background-color: #f776b6; padding: 10px; width: 50%; margin: 0 auto; text-align: center; border-radius: 50px;">HAPPY BIRTHDAY BABY</h1>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <p>hi baby</p>
+
+
+
+
+
+
+
+
+
+
+
+<a href="page2.html" target="_blank">
+        <button style="margin: 0 auto; display: block; background-color: #e44695; color: rgb(255, 255, 2); height: 35px; border-radius: 5px;"><b>NEXT BABY KONG MAGANDA!!</b></button>
+</a>
+
+        
+</body>
+</html>
